@@ -3,7 +3,6 @@ package de.dennisthegamer.xptracker;
 import de.dennisthegamer.xptracker.config.XPTrackerConfig;
 import org.joml.Matrix3x2fStack;
 import net.fabricmc.fabric.api.client.rendering.v1.hud.HudElement;
-import net.minecraft.client.DeltaTracker;
 import net.minecraft.client.Minecraft;
 import net.minecraft.client.gui.Font;
 import net.minecraft.client.gui.GuiGraphicsExtractor;
@@ -24,7 +23,7 @@ public class XPTrackerHudElement implements HudElement {
 	private static final int ICON_GAP = 1;
 
 	@Override
-	public void extractRenderState(@Nullable GuiGraphicsExtractor graphics, @Nullable DeltaTracker deltaTracker) {
+	public void extractRenderState(@Nullable GuiGraphicsExtractor graphics) {
 		XPTrackerConfig config = XPTrackerConfig.getInstance();
 		if (!config.hudEnabled) return;
 
